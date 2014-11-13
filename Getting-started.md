@@ -1,4 +1,4 @@
-** Note: this repo is currently in development. Please help us test and report any issues you encounter.**
+**Note: this repo is currently in development. Please help us test and report any issues you encounter.**
 
 # Getting started
 
@@ -21,6 +21,15 @@ If lat and lng are blank, the result is assumed to be statewide.
 
 ## Templates
 
+### General templating
+
+- The detail view requires a `vm.item` prefix on each column name.
+- The search view is using a `result` prefix, but this can be changed by [editing this line](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L74) `result in vm.searchResults`
+- for a column named 'Services' use `{{ vm.item.Services }}`
+- columns with spaces require this syntax—example: for 'Additional information' use `{{ vm.item[ 'Additional information' ] }}
+- to hide markup if a column is blank, use [ngif](https://code.angularjs.org/1.2.26/docs/api/ng/directive/ngIf) [See example](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L79)
+- for more information, read [angular templates](https://code.angularjs.org/1.2.26/docs/guide/templates)
+
 ### index.html
 
 This is the main page for your service, with additional code to load the angularjs framework.
@@ -31,16 +40,6 @@ We used 1.2.26 for increased IE support.
   <meta name="DCTERMS.source" scheme="DCTERMS.URI" content="https://data.qld.gov.au/dataset/test-csc/resource/81d78d4f-0cad-4145-9fe6-43526036cabf" />
   ```
 - you should edit the page title, metadata, breadcrumbs and navigation like you would on any page (we are considering dynamically controlling titles and navigation based on the current page being viewed in the app—thoughts?)
-
-### General templating
-
-- The detail view requires a `vm.item` prefix on each column name.
-- The search view is using a `result` prefix, but this can be changed by [editing this line](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L74) `result in vm.searchResults`
-- for a column named 'Services' use `{{ vm.item.Services }}`
-- columns with spaces require this syntax—example: for 'Additional information' use `{{ vm.item[ 'Additional information' ] }}
-- to hide markup if a column is blank, use [ngif](https://code.angularjs.org/1.2.26/docs/api/ng/directive/ngIf) [See example](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L79)
-- for more information, read [angular templates](https://code.angularjs.org/1.2.26/docs/guide/templates)
-
 
 ### search.html
 
