@@ -36,9 +36,7 @@ This is the main page for your service, with additional code to load the angular
 We used 1.2.26 for increased IE support.
 
 - you must provide a link to a dataset hosted on [data.qld.gov.au](https://data.qld.gov.au). Example:
-  ```html
-  <meta name="DCTERMS.source" scheme="DCTERMS.URI" content="https://data.qld.gov.au/dataset/test-csc/resource/81d78d4f-0cad-4145-9fe6-43526036cabf" />
-  ```
+  `<meta name="DCTERMS.source" scheme="DCTERMS.URI" content="https://data.qld.gov.au/dataset/test-csc/resource/81d78d4f-0cad-4145-9fe6-43526036cabf" />`
 - you should edit the page title, metadata, breadcrumbs and navigation like you would on any page (we are considering dynamically controlling titles and navigation based on the current page being viewed in the app—thoughts?)
 
 ### search.html
