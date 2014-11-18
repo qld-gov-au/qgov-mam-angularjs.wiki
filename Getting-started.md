@@ -27,7 +27,7 @@ If lat and lng are blank, the result is assumed to be statewide.
 - The search view is using a `result` prefix, but this can be changed by [editing this line](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L74) `result in vm.searchResults`
 - for a column named 'Services' use `{{ vm.item.Services }}`
 - columns with spaces require this syntax—example: for 'Additional information' use `{{ vm.item[ 'Additional information' ] }}`
-- to hide markup if a column is blank, use [ngif](https://code.angularjs.org/1.2.26/docs/api/ng/directive/ngIf) [See example](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L79)
+- to hide markup if a column is blank, use [ngif](https://code.angularjs.org/1.2.26/docs/api/ng/directive/ngIf)—[See example](https://github.com/qld-gov-au/qgov-mam-angularjs/blob/master/app/demo/transport/search.html#L79)
 - for more information, read [angular templates](https://code.angularjs.org/1.2.26/docs/guide/templates)
 
 ### index.html
