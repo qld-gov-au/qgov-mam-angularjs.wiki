@@ -16,3 +16,5 @@ The MAM script syncs the search form with URL query string parameters. To select
     <option value="">All</option>
 </select>
 ```
+
+We are reviewing ways to get `ng-selected` supported.
